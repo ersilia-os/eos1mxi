@@ -1,0 +1,37 @@
+{
+  "eos_id": "eos1mxi",
+  "slug": "smiles-pe",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "pointers_only",
+  "caveat": "Only the token vocabulary was learned, by counting frequent pieces of ChEMBL SMILES. The authors removed their cleaned ChEMBL 25 file from the repository, but it is still in its history; the link goes there.",
+  "licence_note": "ChEMBL is CC BY-SA 3.0.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "chembl-25-clean",
+      "status": "pointer",
+      "dataset_role": "self-supervised-pretraining",
+      "dataset": "ChEMBL 25, cleaned by the SmilesPE authors (clean_chembl25.smi)",
+      "n_compounds": 1789388,
+      "label_type": "none",
+      "reason_code": "public_dataset",
+      "reason": "ChEMBL is public, so the authors' cleaned copy (92 MB) is linked.",
+      "dataset_url": "https://github.com/XinhaoLi74/SmilesPE/blob/95b4b107e83a9cfdf87beff50dff55d8019aa07c/Examples/clean_chembl25.smi",
+      "data_license": "CC-BY-SA-3.0",
+      "data_license_source": "https://chembl.gitbook.io/chembl-interface-documentation/about",
+      "data_license_basis": "database-terms",
+      "evidence": "Examples/train_SPE.ipynb in XinhaoLi74/SmilesPE: 1,789,388 SMILES read. The shipped SPE_ChEMBL.txt is identical to the authors' file (md5 4851f604). The linked file has the same 1,789,388 lines (counted 2026-12-24).",
+      "confidence": "high",
+      "note": "1,695,655 different molecules; with one random rewriting of each, 3,473,557 SMILES were counted."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
